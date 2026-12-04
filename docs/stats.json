@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:43:31.980666",
+  "generated_at": "2026-12-04T11:58:36.121964",
   "repository": {
     "owner": "Domain-Connect",
     "name": "Templates",
@@ -9,7 +9,7 @@
     "total_templates": 3327,
     "total_providers": 2169,
     "total_merged_prs": 3046,
-    "total_open_prs": 105,
+    "total_open_prs": 123,
     "total_contributors": 461,
     "avg_records_per_template": 3.05
   },
@@ -1647,7 +1647,7 @@
     },
     {
       "month": "2026-12",
-      "created": 102,
+      "created": 123,
       "merged": 72
     }
   ],
@@ -2469,22 +2469,22 @@
     {
       "month": "2026-12",
       "AI crap": 0,
-      "Checklist of common problems not complete": 5,
+      "Checklist of common problems not complete": 9,
       "Chores": 0,
       "Forged editor links": 0,
-      "PR description incomplete": 22,
+      "PR description incomplete": 26,
       "Stale": 0,
-      "Test links missing": 25,
-      "automerge-possible": 89,
+      "Test links missing": 32,
+      "automerge-possible": 101,
       "blocked": 0,
       "duplicate": 0,
       "filename-error": 0,
-      "hostRequired": 25,
+      "hostRequired": 35,
       "new review needed": 0,
       "no syncPubKeyDomain": 0,
       "question": 0,
       "review issues": 0,
-      "schema-error": 0,
+      "schema-error": 1,
       "syncBlock": 0,
       "warnPhishing": 0
     }
@@ -3258,6 +3258,495 @@
   },
   "recent_prs": [
     {
+      "number": 3689,
+      "title": "Add withbaker.com white-label template",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T11:36:14Z",
+      "updated_at": "2026-12-04T11:36:49Z",
+      "merged_at": null,
+      "author": "bifetito",
+      "author_avatar": "https://avatars.githubusercontent.com/u/6294073?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3689",
+      "labels": [
+        "hostRequired",
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "withbaker",
+          "service_id": "com.white-label",
+          "filename": "withbaker.com.white-label.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3688,
+      "title": "Add Cloudcode Domain Connect templates (cldcode.host and cloudcode.io.vn)",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T11:35:18Z",
+      "updated_at": "2026-12-04T11:36:05Z",
+      "merged_at": null,
+      "author": "RumiDaNeko",
+      "author_avatar": "https://avatars.githubusercontent.com/u/77107580?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3688",
+      "labels": [
+        "hostRequired"
+      ],
+      "templates": [
+        {
+          "provider_id": "cldcode",
+          "service_id": "host.minecraft",
+          "filename": "cldcode.host.minecraft.json",
+          "logo_url": null,
+          "status": "added"
+        },
+        {
+          "provider_id": "cldcode",
+          "service_id": "host.web",
+          "filename": "cldcode.host.web.json",
+          "logo_url": null,
+          "status": "added"
+        },
+        {
+          "provider_id": "cloudcode",
+          "service_id": "io.vn.vps-ipv6",
+          "filename": "cloudcode.io.vn.vps-ipv6.json",
+          "logo_url": null,
+          "status": "added"
+        },
+        {
+          "provider_id": "cloudcode",
+          "service_id": "io.vn.vps-nat",
+          "filename": "cloudcode.io.vn.vps-nat.json",
+          "logo_url": null,
+          "status": "added"
+        },
+        {
+          "provider_id": "cloudcode",
+          "service_id": "io.vn.vps-web",
+          "filename": "cloudcode.io.vn.vps-web.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3687,
+      "title": "Add onneta.com.site template (Onneta)",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T11:21:27Z",
+      "updated_at": "2026-12-04T11:22:13Z",
+      "merged_at": null,
+      "author": "majdiq1",
+      "author_avatar": "https://avatars.githubusercontent.com/u/206599079?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3687",
+      "labels": [
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "onneta",
+          "service_id": "com.site",
+          "filename": "onneta.com.site.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3686,
+      "title": "Add Salesio website template for root and www (salesio.app/site)",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T11:20:10Z",
+      "updated_at": "2026-12-04T11:21:26Z",
+      "merged_at": null,
+      "author": "zoilagr",
+      "author_avatar": "https://avatars.githubusercontent.com/u/166153986?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3686",
+      "labels": [
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "salesio",
+          "service_id": "app.site",
+          "filename": "salesio.app.site.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3685,
+      "title": "SeedWebs, 2 templates",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T11:05:29Z",
+      "updated_at": "2026-12-04T11:06:11Z",
+      "merged_at": null,
+      "author": "mennwebs",
+      "author_avatar": "https://avatars.githubusercontent.com/u/4017086?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3685",
+      "labels": [
+        "hostRequired",
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "seedwebs",
+          "service_id": "com.subdomain",
+          "filename": "seedwebs.com.subdomain.json",
+          "logo_url": null,
+          "status": "added"
+        },
+        {
+          "provider_id": "seedwebs",
+          "service_id": "com.website-cloudflare",
+          "filename": "seedwebs.com.website-cloudflare.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3684,
+      "title": "Update ClickGrow domain auth and link branding records",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T10:23:04Z",
+      "updated_at": "2026-12-04T10:23:53Z",
+      "merged_at": null,
+      "author": "dcdavidheisnam",
+      "author_avatar": "https://avatars.githubusercontent.com/u/124228165?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3684",
+      "labels": [
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "clickgrow",
+          "service_id": "ai.email",
+          "filename": "clickgrow.ai.email.json",
+          "logo_url": "https://clickgrow-v2-prod-public.s3.clickgrow.ai/domain-connect/icon.svg",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "number": 3683,
+      "title": "Add otipi.co.il / email template",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T09:47:55Z",
+      "updated_at": "2026-12-04T09:51:12Z",
+      "merged_at": null,
+      "author": "planetebatel-cloud",
+      "author_avatar": "https://avatars.githubusercontent.com/u/275273336?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3683",
+      "labels": [
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "otipi",
+          "service_id": "co.il.email",
+          "filename": "otipi.co.il.email.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3682,
+      "title": "Add bytesms.com domainclaim template",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T06:20:46Z",
+      "updated_at": "2026-12-04T06:25:57Z",
+      "merged_at": null,
+      "author": "aomkoyo",
+      "author_avatar": "https://avatars.githubusercontent.com/u/59776731?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3682",
+      "labels": [
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "bytesms",
+          "service_id": "com.domainclaim",
+          "filename": "bytesms.com.domainclaim.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3681,
+      "title": "Add combusinesscenter.com site template",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T05:44:04Z",
+      "updated_at": "2026-12-04T05:44:33Z",
+      "merged_at": null,
+      "author": "combcus",
+      "author_avatar": "https://avatars.githubusercontent.com/u/360079444?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3681",
+      "labels": [
+        "hostRequired"
+      ],
+      "templates": [
+        {
+          "provider_id": "combusinesscenter",
+          "service_id": "com.site",
+          "filename": "combusinesscenter.com.site.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3678,
+      "title": "Add automationkaro.com addon CNAME template",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T04:39:22Z",
+      "updated_at": "2026-12-04T05:01:09Z",
+      "merged_at": null,
+      "author": "chandan988",
+      "author_avatar": "https://avatars.githubusercontent.com/u/93937951?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3678",
+      "labels": [
+        "PR description incomplete",
+        "hostRequired",
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "automationkaro",
+          "service_id": "com.addon-platform",
+          "filename": "automationkaro.com.addon-platform.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3677,
+      "title": "Add mailglo.com setup template",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T04:21:29Z",
+      "updated_at": "2026-12-04T04:22:18Z",
+      "merged_at": null,
+      "author": "okdas",
+      "author_avatar": "https://avatars.githubusercontent.com/u/4950477?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3677",
+      "labels": [
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "mailglo",
+          "service_id": "com.setup",
+          "filename": "mailglo.com.setup.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3676,
+      "title": "Add stepforge.app customdomain template",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T04:16:29Z",
+      "updated_at": "2026-12-04T04:17:07Z",
+      "merged_at": null,
+      "author": "nowodev",
+      "author_avatar": "https://avatars.githubusercontent.com/u/43044740?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3676",
+      "labels": [
+        "hostRequired",
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "stepforge",
+          "service_id": "app.customdomain",
+          "filename": "stepforge.app.customdomain.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3675,
+      "title": "Add getsmol.app website template",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T03:06:26Z",
+      "updated_at": "2026-12-04T03:07:21Z",
+      "merged_at": null,
+      "author": "wwc-jack",
+      "author_avatar": "https://avatars.githubusercontent.com/u/290176630?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3675",
+      "labels": [],
+      "templates": [
+        {
+          "provider_id": "getsmol",
+          "service_id": "app.website",
+          "filename": "getsmol.app.website.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3674,
+      "title": "add Jagassar, Website",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T02:56:09Z",
+      "updated_at": "2026-12-04T02:56:48Z",
+      "merged_at": null,
+      "author": "jagassargroup",
+      "author_avatar": "https://avatars.githubusercontent.com/u/235382098?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3674",
+      "labels": [
+        "hostRequired",
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "jagassar",
+          "service_id": "ca.website",
+          "filename": "jagassar.ca.website.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3673,
+      "title": "automasend.com email-forwarding v2: update SPF include, add DKIM CNAME, logoUrl and description",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T01:46:30Z",
+      "updated_at": "2026-12-04T01:47:24Z",
+      "merged_at": null,
+      "author": "n3-rd",
+      "author_avatar": "https://avatars.githubusercontent.com/u/56776094?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3673",
+      "labels": [
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "automasend",
+          "service_id": "com.email-forwarding",
+          "filename": "automasend.com.email-forwarding.json",
+          "logo_url": null,
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "number": 3672,
+      "title": "Update whattheweb.org website template: www and apex groups (v2)",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T01:44:57Z",
+      "updated_at": "2026-12-04T01:45:35Z",
+      "merged_at": null,
+      "author": "Aupourbau",
+      "author_avatar": "https://avatars.githubusercontent.com/u/17118172?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3672",
+      "labels": [],
+      "templates": [
+        {
+          "provider_id": "whattheweb",
+          "service_id": "org.website",
+          "filename": "whattheweb.org.website.json",
+          "logo_url": "https://mcp.whattheweb.org/claude-connector-icon-256.png",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "number": 3671,
+      "title": "add SmallPOP Marketing, SmallPOP website on a subdomain",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T00:28:24Z",
+      "updated_at": "2026-12-04T00:32:14Z",
+      "merged_at": null,
+      "author": "Compustar82",
+      "author_avatar": "https://avatars.githubusercontent.com/u/5505526?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3671",
+      "labels": [],
+      "templates": [
+        {
+          "provider_id": "smallpopmarketing",
+          "service_id": "com.websitesubdomain",
+          "filename": "smallpopmarketing.com.websitesubdomain.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3670,
+      "title": "Add FIGA Web Studio staging ownership verification template",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T00:07:21Z",
+      "updated_at": "2026-12-04T00:20:44Z",
+      "merged_at": null,
+      "author": "Dalmosartori",
+      "author_avatar": "https://avatars.githubusercontent.com/u/186244722?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3670",
+      "labels": [
+        "hostRequired"
+      ],
+      "templates": [
+        {
+          "provider_id": "figawebstudio",
+          "service_id": "com.staging-ownership",
+          "filename": "figawebstudio.com.staging-ownership.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3669,
+      "title": "add Migma, Email Sending",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T23:30:08Z",
+      "updated_at": "2026-12-03T23:31:03Z",
+      "merged_at": null,
+      "author": "AdamSEY",
+      "author_avatar": "https://avatars.githubusercontent.com/u/28712999?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3669",
+      "labels": [],
+      "templates": [
+        {
+          "provider_id": "migma",
+          "service_id": "ai.email-root",
+          "filename": "migma.ai.email-root.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
       "number": 3668,
       "title": "Add MAIL4US email template (mail4us.io.email.json)",
       "state": "open",
@@ -3688,7 +4177,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-03T09:57:08Z",
-      "updated_at": "2026-12-03T09:57:54Z",
+      "updated_at": "2026-12-04T01:47:43Z",
       "merged_at": null,
       "author": "miguelduartecruz",
       "author_avatar": "https://avatars.githubusercontent.com/u/160418046?v=4",
@@ -3834,7 +4323,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-02T15:23:30Z",
-      "updated_at": "2026-12-02T15:27:41Z",
+      "updated_at": "2026-12-04T11:04:50Z",
       "merged_at": null,
       "author": "redplumm-support",
       "author_avatar": "https://avatars.githubusercontent.com/u/59418017?v=4",
@@ -4004,7 +4493,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-02T03:37:25Z",
-      "updated_at": "2026-12-03T09:19:18Z",
+      "updated_at": "2026-12-04T10:54:48Z",
       "merged_at": null,
       "author": "Akokjk",
       "author_avatar": "https://avatars.githubusercontent.com/u/3386146?v=4",
@@ -4043,30 +4532,6 @@
           "filename": "practisan.com.website.json",
           "logo_url": "https://practisan.com/brand/practisan-logo-light.svg",
           "status": "modified"
-        }
-      ]
-    },
-    {
-      "number": 3598,
-      "title": "Add mailglo.com setup template",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T01:47:17Z",
-      "updated_at": "2026-12-03T06:41:36Z",
-      "merged_at": null,
-      "author": "okdas",
-      "author_avatar": "https://avatars.githubusercontent.com/u/4950477?v=4",
-      "url": "https://github.com/Domain-Connect/Templates/pull/3598",
-      "labels": [
-        "automerge-possible"
-      ],
-      "templates": [
-        {
-          "provider_id": "mailglo",
-          "service_id": "com.setup",
-          "filename": "mailglo.com.setup.json",
-          "logo_url": null,
-          "status": "added"
         }
       ]
     },
@@ -4742,7 +5207,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-11-19T16:39:46Z",
-      "updated_at": "2026-12-03T22:23:57Z",
+      "updated_at": "2026-12-04T08:46:11Z",
       "merged_at": null,
       "author": "referrio-uk",
       "author_avatar": "https://avatars.githubusercontent.com/u/358816509?v=4",
@@ -6162,7 +6627,7 @@
     "last_30_days": [
       {
         "login": "pawel-kow",
-        "review_count": 783,
+        "review_count": 782,
         "avatar_url": "https://avatars.githubusercontent.com/u/28707030?u=dcf13a53b3f5cccaca5cf0dfe5052f007e2cfc7f&v=4",
         "profile_url": "https://github.com/pawel-kow"
       },
@@ -6171,12 +6636,6 @@
         "review_count": 7,
         "avatar_url": "https://avatars.githubusercontent.com/in/946600?v=4",
         "profile_url": "https://github.com/apps/copilot-pull-request-reviewer"
-      },
-      {
-        "login": "RohanD-GD",
-        "review_count": 1,
-        "avatar_url": "https://avatars.githubusercontent.com/u/73178970?v=4",
-        "profile_url": "https://github.com/RohanD-GD"
       }
     ]
   },
