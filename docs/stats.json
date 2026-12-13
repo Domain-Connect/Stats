@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-12T12:52:42.839168",
+  "generated_at": "2026-12-13T10:41:32.279606",
   "repository": {
     "owner": "Domain-Connect",
     "name": "Templates",
     "url": "https://github.com/Domain-Connect/Templates"
   },
   "summary": {
-    "total_templates": 3645,
-    "total_providers": 2382,
-    "total_merged_prs": 3325,
-    "total_open_prs": 99,
+    "total_templates": 3672,
+    "total_providers": 2395,
+    "total_merged_prs": 3346,
+    "total_open_prs": 93,
     "total_contributors": 462,
-    "avg_records_per_template": 3.07
+    "avg_records_per_template": 3.06
   },
   "templates_growth": [
     {
@@ -622,9 +622,9 @@
     },
     {
       "month": "2026-12",
-      "added": 403,
+      "added": 430,
       "deleted": 0,
-      "cumulative": 3645
+      "cumulative": 3672
     }
   ],
   "providers_growth": [
@@ -1100,8 +1100,8 @@
     },
     {
       "month": "2026-12",
-      "added": 266,
-      "cumulative": 2382
+      "added": 279,
+      "cumulative": 2395
     }
   ],
   "pr_activity": [
@@ -1647,8 +1647,8 @@
     },
     {
       "month": "2026-12",
-      "created": 398,
-      "merged": 350
+      "created": 414,
+      "merged": 371
     }
   ],
   "pr_time_to_merge": [
@@ -2469,17 +2469,17 @@
     {
       "month": "2026-12",
       "AI crap": 0,
-      "Checklist of common problems not complete": 36,
+      "Checklist of common problems not complete": 37,
       "Chores": 0,
       "Forged editor links": 1,
-      "PR description incomplete": 87,
+      "PR description incomplete": 88,
       "Stale": 0,
-      "Test links missing": 114,
-      "automerge-possible": 340,
+      "Test links missing": 117,
+      "automerge-possible": 354,
       "blocked": 0,
       "duplicate": 0,
       "filename-error": 0,
-      "hostRequired": 130,
+      "hostRequired": 137,
       "new review needed": 0,
       "no syncPubKeyDomain": 3,
       "question": 0,
@@ -2918,23 +2918,23 @@
   "record_types": [
     {
       "type": "CNAME",
-      "count": 2594
+      "count": 2613
     },
     {
       "type": "TXT",
-      "count": 2133
+      "count": 2147
     },
     {
       "type": "SPFM",
-      "count": 904
+      "count": 908
     },
     {
       "type": "MX",
-      "count": 831
+      "count": 834
     },
     {
       "type": "A",
-      "count": 762
+      "count": 765
     },
     {
       "type": "REDIR301",
@@ -2942,7 +2942,7 @@
     },
     {
       "type": "AAAA",
-      "count": 68
+      "count": 69
     },
     {
       "type": "SRV",
@@ -3046,6 +3046,12 @@
         "template_count": 7
       },
       {
+        "provider_id": "getqsoft.com",
+        "provider_name": "qSoft",
+        "logo_url": "https://qmail.getqsoft.com/brand/qmail-logo.svg",
+        "template_count": 7
+      },
+      {
         "provider_id": "getreadydigital.com",
         "provider_name": "GetReadyDigital",
         "logo_url": "https://getreadydigital.com/wp-content/uploads/2023/04/cropped-GR-Logo-Favicon-192x192.png",
@@ -3055,6 +3061,12 @@
         "provider_id": "selfmades.co",
         "provider_name": "Selfmades",
         "logo_url": "https://selfmades.co/selfmades-icon-green-v2.png",
+        "template_count": 7
+      },
+      {
+        "provider_id": "seqra.app",
+        "provider_name": "Seqra",
+        "logo_url": "https://seqra.app/favicon.svg",
         "template_count": 7
       },
       {
@@ -3074,21 +3086,100 @@
         "provider_name": "DFYWeb",
         "logo_url": "https://portal.dfyweb.com/dfyweb-logo.png",
         "template_count": 6
-      },
-      {
-        "provider_id": "eteacher.pro",
-        "provider_name": "eTeacher PRO",
-        "logo_url": "https://eteacher.pro/Portals/87/SingleLine_200.jpg",
-        "template_count": 6
-      },
-      {
-        "provider_id": "lindo.ai",
-        "provider_name": "Lindo",
-        "logo_url": "https://cdn.ln-cdn.com/image/whitelabel/logo/app.lindo.ai.png",
-        "template_count": 6
       }
     ],
     "last_30_added": [
+      {
+        "provider_id": "hookrabbit.com",
+        "provider_name": "HookRabbit",
+        "logo_url": "https://www.hookrabbit.com/brand/logo.png",
+        "template_count": 2,
+        "first_added": "2026-12-12"
+      },
+      {
+        "provider_id": "elevay.app",
+        "provider_name": "Elevay",
+        "logo_url": "https://elevay.app/logo-Elevay.svg",
+        "template_count": 1,
+        "first_added": "2026-12-12"
+      },
+      {
+        "provider_id": "getqsoft.com",
+        "provider_name": "qSoft",
+        "logo_url": "https://qmail.getqsoft.com/brand/qmail-logo.svg",
+        "template_count": 7,
+        "first_added": "2026-12-12"
+      },
+      {
+        "provider_id": "meingastreich.com",
+        "provider_name": "Mein Gastreich",
+        "logo_url": "https://app.meingastreich.com/static/brand/mg-mark.svg",
+        "template_count": 2,
+        "first_added": "2026-12-12"
+      },
+      {
+        "provider_id": "adalev.com",
+        "provider_name": "Adalev",
+        "logo_url": "https://adalev.com/icon.png",
+        "template_count": 2,
+        "first_added": "2026-12-12"
+      },
+      {
+        "provider_id": "tridentradar.com",
+        "provider_name": "Trident Radar",
+        "logo_url": null,
+        "template_count": 1,
+        "first_added": "2026-12-12"
+      },
+      {
+        "provider_id": "sharemango.com",
+        "provider_name": "ShareMango",
+        "logo_url": "https://sharemango.com/icon.svg",
+        "template_count": 1,
+        "first_added": "2026-12-12"
+      },
+      {
+        "provider_id": "maxxie.app",
+        "provider_name": "Maxxie",
+        "logo_url": "https://www.maxxie.app/maxxie-logo.svg",
+        "template_count": 1,
+        "first_added": "2026-12-12"
+      },
+      {
+        "provider_id": "tourtify.com",
+        "provider_name": "Tourtify",
+        "logo_url": "https://app.tourtify.com/logo.svg",
+        "template_count": 2,
+        "first_added": "2026-12-12"
+      },
+      {
+        "provider_id": "pelican.dev",
+        "provider_name": "Pelican",
+        "logo_url": "https://pelican.dev/img/site/logo.png",
+        "template_count": 1,
+        "first_added": "2026-12-12"
+      },
+      {
+        "provider_id": "gate.software",
+        "provider_name": "GATE",
+        "logo_url": "https://dash.gate1.dev/public/assets/gate-wordmark-ink.svg",
+        "template_count": 2,
+        "first_added": "2026-12-12"
+      },
+      {
+        "provider_id": "getblogfast.com",
+        "provider_name": "BlogFast",
+        "logo_url": "https://getblogfast.com/favicon.svg",
+        "template_count": 1,
+        "first_added": "2026-12-12"
+      },
+      {
+        "provider_id": "arvices.com",
+        "provider_name": "Arvices",
+        "logo_url": "https://arvices.com/arvices.svg",
+        "template_count": 1,
+        "first_added": "2026-12-12"
+      },
       {
         "provider_id": "yousendit.io",
         "provider_name": "YouSendIt",
@@ -3137,112 +3228,21 @@
         "logo_url": "https://fmdojo.com/images/fmdojo-app-icon.svg",
         "template_count": 1,
         "first_added": "2026-12-11"
-      },
-      {
-        "provider_id": "fencecloser.com",
-        "provider_name": "FenceCloser",
-        "logo_url": "https://fencecloser.com/icon.svg",
-        "template_count": 2,
-        "first_added": "2026-12-11"
-      },
-      {
-        "provider_id": "cockpits.io",
-        "provider_name": "Cockpit",
-        "logo_url": "https://dashboard.cockpits.io/logo.png",
-        "template_count": 2,
-        "first_added": "2026-12-11"
-      },
-      {
-        "provider_id": "websitesbydoddle.co.uk",
-        "provider_name": "Websites by Doddle",
-        "logo_url": "https://websitesbydoddle.co.uk/apple-touch-icon.png",
-        "template_count": 1,
-        "first_added": "2026-12-11"
-      },
-      {
-        "provider_id": "sendfalk.com",
-        "provider_name": "Sendfalk",
-        "logo_url": "https://sendfalk.com/sendfalk.svg",
-        "template_count": 1,
-        "first_added": "2026-12-11"
-      },
-      {
-        "provider_id": "kdrop.live",
-        "provider_name": "KDrop",
-        "logo_url": "https://kdrop.live/icon.svg",
-        "template_count": 1,
-        "first_added": "2026-12-11"
-      },
-      {
-        "provider_id": "byos.work",
-        "provider_name": "BYOS",
-        "logo_url": "https://byos.work/logo.svg",
-        "template_count": 1,
-        "first_added": "2026-12-11"
-      },
-      {
-        "provider_id": "sendi.mn",
-        "provider_name": "Sendi",
-        "logo_url": "https://sendi.mn/favicon.svg",
-        "template_count": 1,
-        "first_added": "2026-12-11"
-      },
-      {
-        "provider_id": "industriesdesign.com",
-        "provider_name": "Industries Design",
-        "logo_url": "https://industriesdesign.com/logo.png",
-        "template_count": 1,
-        "first_added": "2026-12-11"
-      },
-      {
-        "provider_id": "barely.ai",
-        "provider_name": "barely",
-        "logo_url": "https://www.barely.ai/_static/logo.png",
-        "template_count": 1,
-        "first_added": "2026-12-11"
-      },
-      {
-        "provider_id": "webtech-bd.com",
-        "provider_name": "WebTech BD",
-        "logo_url": "https://webtech-bd.com/images/brand/logo-horizontal.png",
-        "template_count": 1,
-        "first_added": "2026-12-11"
-      },
-      {
-        "provider_id": "mailraft.com",
-        "provider_name": "MailRaft",
-        "logo_url": "https://mailraft.com/favicon.svg",
-        "template_count": 1,
-        "first_added": "2026-12-11"
-      },
-      {
-        "provider_id": "sentinstone.com",
-        "provider_name": "Sent in Stone by semicognito",
-        "logo_url": "https://sentinstone.com/brand/logo.svg",
-        "template_count": 1,
-        "first_added": "2026-12-10"
-      },
-      {
-        "provider_id": "judzad.com",
-        "provider_name": "Judzad",
-        "logo_url": null,
-        "template_count": 1,
-        "first_added": "2026-12-10"
       }
     ]
   },
   "feature_usage": {
-    "total_templates": 3645,
+    "total_templates": 3672,
     "features": [
       {
         "name": "syncPubKeyDomain",
         "label": "syncPubKeyDomain",
-        "count": 3574
+        "count": 3601
       },
       {
         "name": "syncRedirectDomain",
         "label": "syncRedirectDomain",
-        "count": 3121
+        "count": 3147
       },
       {
         "name": "warnPhishing",
@@ -3252,128 +3252,270 @@
       {
         "name": "hostRequired",
         "label": "hostRequired",
-        "count": 1160
+        "count": 1169
       }
     ]
   },
   "recent_prs": [
     {
-      "number": 3964,
-      "title": "Add qSoft qMail templates (getqsoft.com)",
+      "number": 3980,
+      "title": "Add OneMailStack Serverpod domain ownership TXT template",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-12T12:23:28Z",
-      "updated_at": "2026-12-12T12:24:10Z",
+      "created_at": "2026-12-13T10:32:11Z",
+      "updated_at": "2026-12-13T10:32:56Z",
       "merged_at": null,
-      "author": "OffQuantum",
-      "author_avatar": "https://avatars.githubusercontent.com/u/107702697?v=4",
-      "url": "https://github.com/Domain-Connect/Templates/pull/3964",
+      "author": "radvansky-tomas",
+      "author_avatar": "https://avatars.githubusercontent.com/u/12473664?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3980",
       "labels": [
         "automerge-possible"
       ],
       "templates": [
         {
-          "provider_id": "getqsoft",
-          "service_id": "com.brevo-auth",
-          "filename": "getqsoft.com.brevo-auth.json",
-          "logo_url": null,
-          "status": "added"
-        },
-        {
-          "provider_id": "getqsoft",
-          "service_id": "com.qmail-discovery",
-          "filename": "getqsoft.com.qmail-discovery.json",
-          "logo_url": null,
-          "status": "added"
-        },
-        {
-          "provider_id": "getqsoft",
-          "service_id": "com.qmail-dmarc",
-          "filename": "getqsoft.com.qmail-dmarc.json",
-          "logo_url": null,
-          "status": "added"
-        },
-        {
-          "provider_id": "getqsoft",
-          "service_id": "com.qmail-inbound",
-          "filename": "getqsoft.com.qmail-inbound.json",
-          "logo_url": null,
-          "status": "added"
-        },
-        {
-          "provider_id": "getqsoft",
-          "service_id": "com.qmail-verification",
-          "filename": "getqsoft.com.qmail-verification.json",
-          "logo_url": null,
-          "status": "added"
-        },
-        {
-          "provider_id": "getqsoft",
-          "service_id": "com.ses-dkim",
-          "filename": "getqsoft.com.ses-dkim.json",
-          "logo_url": null,
-          "status": "added"
-        },
-        {
-          "provider_id": "getqsoft",
-          "service_id": "com.ses-mailfrom",
-          "filename": "getqsoft.com.ses-mailfrom.json",
+          "provider_id": "onemailstack",
+          "service_id": "com.ownership-txt-serverpod",
+          "filename": "onemailstack.com.ownership-txt-serverpod.json",
           "logo_url": null,
           "status": "added"
         }
       ]
     },
     {
-      "number": 3963,
-      "title": "Update Hajor (hajor.sa) templates to v2",
+      "number": 3979,
+      "title": "Add 8200academy.com.cyber-verify template",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-12T12:23:17Z",
-      "updated_at": "2026-12-12T12:23:59Z",
+      "created_at": "2026-12-13T07:49:06Z",
+      "updated_at": "2026-12-13T07:49:45Z",
       "merged_at": null,
-      "author": "hajor-sa",
-      "author_avatar": "https://avatars.githubusercontent.com/u/366270356?v=4",
-      "url": "https://github.com/Domain-Connect/Templates/pull/3963",
+      "author": "DavidShusterman",
+      "author_avatar": "https://avatars.githubusercontent.com/u/16805596?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3979",
       "labels": [
         "automerge-possible"
       ],
       "templates": [
         {
-          "provider_id": "hajor",
-          "service_id": "sa.mailinbound",
-          "filename": "hajor.sa.mailinbound.json",
-          "logo_url": "https://hajor.sa/icons/hajor-512.png",
-          "status": "modified"
-        },
-        {
-          "provider_id": "hajor",
-          "service_id": "sa.website",
-          "filename": "hajor.sa.website.json",
-          "logo_url": "https://hajor.sa/icons/hajor-512.png",
-          "status": "modified"
+          "provider_id": "8200academy",
+          "service_id": "com.cyber-verify",
+          "filename": "8200academy.com.cyber-verify.json",
+          "logo_url": null,
+          "status": "added"
         }
       ]
     },
     {
-      "number": 3962,
-      "title": "Add hyperzod.com store-root template (Cloudflare root domain)",
+      "number": 3978,
+      "title": "Add aivapt.com domain-verify template",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-12T09:13:31Z",
-      "updated_at": "2026-12-12T09:14:13Z",
+      "created_at": "2026-12-13T07:00:44Z",
+      "updated_at": "2026-12-13T07:04:51Z",
       "merged_at": null,
-      "author": "Azeem00786",
-      "author_avatar": "https://avatars.githubusercontent.com/u/91094418?v=4",
-      "url": "https://github.com/Domain-Connect/Templates/pull/3962",
+      "author": "LAISULLAH",
+      "author_avatar": "https://avatars.githubusercontent.com/u/203001609?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3978",
+      "labels": [
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "aivapt",
+          "service_id": "com.domain-verify",
+          "filename": "aivapt.com.domain-verify.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3977,
+      "title": "Gathered Type, 3 templates",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-13T06:06:44Z",
+      "updated_at": "2026-12-13T06:52:06Z",
+      "merged_at": null,
+      "author": "sungkhum",
+      "author_avatar": "https://avatars.githubusercontent.com/u/1120218?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3977",
+      "labels": [
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "gatheredtype",
+          "service_id": "com.cloud-campaigns",
+          "filename": "gatheredtype.com.cloud-campaigns.json",
+          "logo_url": null,
+          "status": "added"
+        },
+        {
+          "provider_id": "gatheredtype",
+          "service_id": "com.cloud-devotional",
+          "filename": "gatheredtype.com.cloud-devotional.json",
+          "logo_url": null,
+          "status": "added"
+        },
+        {
+          "provider_id": "gatheredtype",
+          "service_id": "com.cloud",
+          "filename": "gatheredtype.com.cloud.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3976,
+      "title": "Add LumaMeld maker storefront www template",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-13T04:59:39Z",
+      "updated_at": "2026-12-13T05:06:57Z",
+      "merged_at": null,
+      "author": "ogoudge",
+      "author_avatar": "https://avatars.githubusercontent.com/u/29407262?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3976",
+      "labels": [
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "lumameld",
+          "service_id": "com.maker-storefront-www",
+          "filename": "lumameld.com.maker-storefront-www.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3975,
+      "title": "Add chatqr.com site template",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-13T04:17:28Z",
+      "updated_at": "2026-12-13T04:18:14Z",
+      "merged_at": null,
+      "author": "bfalt",
+      "author_avatar": "https://avatars.githubusercontent.com/u/30223058?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3975",
       "labels": [
         "hostRequired",
         "automerge-possible"
       ],
       "templates": [
         {
-          "provider_id": "hyperzod",
-          "service_id": "com.store-root",
-          "filename": "hyperzod.com.store-root.json",
+          "provider_id": "chatqr",
+          "service_id": "com.site",
+          "filename": "chatqr.com.site.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3974,
+      "title": "update Porfa, Email sending domain (v4: add ownership-proof record)",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-13T04:17:22Z",
+      "updated_at": "2026-12-13T04:17:56Z",
+      "merged_at": null,
+      "author": "elliscosix",
+      "author_avatar": "https://avatars.githubusercontent.com/u/187577220?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3974",
+      "labels": [
+        "hostRequired",
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "porfa",
+          "service_id": "ai.email-sending",
+          "filename": "porfa.ai.email-sending.json",
+          "logo_url": "https://app.porfa.ai/icon.svg",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "number": 3973,
+      "title": "Add Craftbench website templates (craftbench.dev)",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-13T03:59:48Z",
+      "updated_at": "2026-12-13T04:00:26Z",
+      "merged_at": null,
+      "author": "VanityMan",
+      "author_avatar": "https://avatars.githubusercontent.com/u/10506298?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3973",
+      "labels": [
+        "hostRequired",
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "craftbench",
+          "service_id": "dev.website-root",
+          "filename": "craftbench.dev.website-root.json",
+          "logo_url": null,
+          "status": "added"
+        },
+        {
+          "provider_id": "craftbench",
+          "service_id": "dev.website",
+          "filename": "craftbench.dev.website.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3972,
+      "title": "Add penni-tech.com/bam-email-resend (BAM business email via Resend)",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-13T02:59:05Z",
+      "updated_at": "2026-12-13T02:59:46Z",
+      "merged_at": null,
+      "author": "Sm0kalo",
+      "author_avatar": "https://avatars.githubusercontent.com/u/260758432?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3972",
+      "labels": [
+        "automerge-possible"
+      ],
+      "templates": [
+        {
+          "provider_id": "penni-tech",
+          "service_id": "com.bam-email-resend",
+          "filename": "penni-tech.com.bam-email-resend.json",
+          "logo_url": null,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "number": 3968,
+      "title": "add ShopiYt, ShopiYt online shop",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-12T17:22:06Z",
+      "updated_at": "2026-12-12T17:22:40Z",
+      "merged_at": null,
+      "author": "portalpune",
+      "author_avatar": "https://avatars.githubusercontent.com/u/57669694?v=4",
+      "url": "https://github.com/Domain-Connect/Templates/pull/3968",
+      "labels": [
+        "hostRequired"
+      ],
+      "templates": [
+        {
+          "provider_id": "shopiyt",
+          "service_id": "com.shop",
+          "filename": "shopiyt.com.shop.json",
           "logo_url": null,
           "status": "added"
         }
@@ -3396,352 +3538,6 @@
           "provider_id": "meingastreich",
           "service_id": "com.mail-sender",
           "filename": "meingastreich.com.mail-sender.json",
-          "logo_url": null,
-          "status": "added"
-        }
-      ]
-    },
-    {
-      "number": 3960,
-      "title": "Add Mein Gastreich mail-dmarc template (provider meingastreich.com)",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T08:51:27Z",
-      "updated_at": "2026-12-12T08:52:07Z",
-      "merged_at": null,
-      "author": "kennyxsx",
-      "author_avatar": "https://avatars.githubusercontent.com/u/249901283?v=4",
-      "url": "https://github.com/Domain-Connect/Templates/pull/3960",
-      "labels": [
-        "automerge-possible"
-      ],
-      "templates": [
-        {
-          "provider_id": "meingastreich",
-          "service_id": "com.mail-dmarc",
-          "filename": "meingastreich.com.mail-dmarc.json",
-          "logo_url": null,
-          "status": "added"
-        }
-      ]
-    },
-    {
-      "number": 3959,
-      "title": "Add Mein Gastreich custom-domain template (provider meingastreich.com)",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T08:51:23Z",
-      "updated_at": "2026-12-12T08:52:10Z",
-      "merged_at": null,
-      "author": "kennyxsx",
-      "author_avatar": "https://avatars.githubusercontent.com/u/249901283?v=4",
-      "url": "https://github.com/Domain-Connect/Templates/pull/3959",
-      "labels": [
-        "automerge-possible"
-      ],
-      "templates": [
-        {
-          "provider_id": "meingastreich",
-          "service_id": "com.custom-domain",
-          "filename": "meingastreich.com.custom-domain.json",
-          "logo_url": null,
-          "status": "added"
-        }
-      ]
-    },
-    {
-      "number": 3958,
-      "title": "add Seqra, DMARC record with reports",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T08:39:38Z",
-      "updated_at": "2026-12-12T08:40:27Z",
-      "merged_at": null,
-      "author": "damienmiheev",
-      "author_avatar": "https://avatars.githubusercontent.com/u/11415958?v=4",
-      "url": "https://github.com/Domain-Connect/Templates/pull/3958",
-      "labels": [
-        "automerge-possible"
-      ],
-      "templates": [
-        {
-          "provider_id": "seqra",
-          "service_id": "app.dmarc-reports",
-          "filename": "seqra.app.dmarc-reports.json",
-          "logo_url": null,
-          "status": "added"
-        }
-      ]
-    },
-    {
-      "number": 3957,
-      "title": "modify Seqra, Hosted MTA-STS and SMTP TLS reporting",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T08:39:35Z",
-      "updated_at": "2026-12-12T08:40:18Z",
-      "merged_at": null,
-      "author": "damienmiheev",
-      "author_avatar": "https://avatars.githubusercontent.com/u/11415958?v=4",
-      "url": "https://github.com/Domain-Connect/Templates/pull/3957",
-      "labels": [
-        "automerge-possible"
-      ],
-      "templates": [
-        {
-          "provider_id": "seqra",
-          "service_id": "app.mta-sts",
-          "filename": "seqra.app.mta-sts.json",
-          "logo_url": "https://seqra.app/favicon.svg",
-          "status": "modified"
-        },
-        {
-          "provider_id": "seqra",
-          "service_id": "app.tlsrpt",
-          "filename": "seqra.app.tlsrpt.json",
-          "logo_url": "https://seqra.app/favicon.svg",
-          "status": "modified"
-        }
-      ]
-    },
-    {
-      "number": 3956,
-      "title": "Adalev, 2 templates",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T08:17:39Z",
-      "updated_at": "2026-12-12T08:18:18Z",
-      "merged_at": null,
-      "author": "nwillgb",
-      "author_avatar": "https://avatars.githubusercontent.com/u/200125112?v=4",
-      "url": "https://github.com/Domain-Connect/Templates/pull/3956",
-      "labels": [
-        "hostRequired",
-        "automerge-possible"
-      ],
-      "templates": [
-        {
-          "provider_id": "adalev",
-          "service_id": "com.publish-apex",
-          "filename": "adalev.com.publish-apex.json",
-          "logo_url": null,
-          "status": "added"
-        },
-        {
-          "provider_id": "adalev",
-          "service_id": "com.publish-subdomain",
-          "filename": "adalev.com.publish-subdomain.json",
-          "logo_url": null,
-          "status": "added"
-        }
-      ]
-    },
-    {
-      "number": 3955,
-      "title": "Add tridentradar.com domain-verify template",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T07:41:29Z",
-      "updated_at": "2026-12-12T07:53:29Z",
-      "merged_at": null,
-      "author": "suhanlee",
-      "author_avatar": "https://avatars.githubusercontent.com/u/2666166?v=4",
-      "url": "https://github.com/Domain-Connect/Templates/pull/3955",
-      "labels": [
-        "automerge-possible"
-      ],
-      "templates": [
-        {
-          "provider_id": "tridentradar",
-          "service_id": "com.domain-verify",
-          "filename": "tridentradar.com.domain-verify.json",
-          "logo_url": null,
-          "status": "added"
-        }
-      ]
-    },
-    {
-      "number": 3954,
-      "title": "Add ShareMango custom domain template",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T07:08:17Z",
-      "updated_at": "2026-12-12T07:09:04Z",
-      "merged_at": null,
-      "author": "hafis11",
-      "author_avatar": "https://avatars.githubusercontent.com/u/42732514?v=4",
-      "url": "https://github.com/Domain-Connect/Templates/pull/3954",
-      "labels": [
-        "hostRequired",
-        "automerge-possible"
-      ],
-      "templates": [
-        {
-          "provider_id": "sharemango",
-          "service_id": "com.custom-domain",
-          "filename": "sharemango.com.custom-domain.json",
-          "logo_url": null,
-          "status": "added"
-        }
-      ]
-    },
-    {
-      "number": 3953,
-      "title": "Add Maxxie email sending template (maxxie.app.email)",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T05:03:47Z",
-      "updated_at": "2026-12-12T05:04:32Z",
-      "merged_at": null,
-      "author": "mmaccio2022",
-      "author_avatar": "https://avatars.githubusercontent.com/u/98831054?v=4",
-      "url": "https://github.com/Domain-Connect/Templates/pull/3953",
-      "labels": [
-        "automerge-possible"
-      ],
-      "templates": [
-        {
-          "provider_id": "maxxie",
-          "service_id": "app.email",
-          "filename": "maxxie.app.email.json",
-          "logo_url": null,
-          "status": "added"
-        }
-      ]
-    },
-    {
-      "number": 3952,
-      "title": "Add tourtify.com website and subdomain templates",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T03:48:33Z",
-      "updated_at": "2026-12-12T03:49:14Z",
-      "merged_at": null,
-      "author": "ughimire",
-      "author_avatar": "https://avatars.githubusercontent.com/u/7588516?v=4",
-      "url": "https://github.com/Domain-Connect/Templates/pull/3952",
-      "labels": [
-        "hostRequired",
-        "automerge-possible"
-      ],
-      "templates": [
-        {
-          "provider_id": "tourtify",
-          "service_id": "com.subdomain",
-          "filename": "tourtify.com.subdomain.json",
-          "logo_url": null,
-          "status": "added"
-        },
-        {
-          "provider_id": "tourtify",
-          "service_id": "com.website",
-          "filename": "tourtify.com.website.json",
-          "logo_url": null,
-          "status": "added"
-        }
-      ]
-    },
-    {
-      "number": 3951,
-      "title": "Add pelican.dev flock-custom-domain template",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T03:36:56Z",
-      "updated_at": "2026-12-12T03:37:43Z",
-      "merged_at": null,
-      "author": "lancepioch",
-      "author_avatar": "https://avatars.githubusercontent.com/u/1296882?v=4",
-      "url": "https://github.com/Domain-Connect/Templates/pull/3951",
-      "labels": [
-        "hostRequired",
-        "automerge-possible"
-      ],
-      "templates": [
-        {
-          "provider_id": "pelican",
-          "service_id": "dev.flock-custom-domain",
-          "filename": "pelican.dev.flock-custom-domain.json",
-          "logo_url": null,
-          "status": "added"
-        }
-      ]
-    },
-    {
-      "number": 3950,
-      "title": "Add gate.software mail and site templates",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T00:06:39Z",
-      "updated_at": "2026-12-12T00:07:31Z",
-      "merged_at": null,
-      "author": "vwallander",
-      "author_avatar": "https://avatars.githubusercontent.com/u/88720449?v=4",
-      "url": "https://github.com/Domain-Connect/Templates/pull/3950",
-      "labels": [
-        "hostRequired",
-        "automerge-possible"
-      ],
-      "templates": [
-        {
-          "provider_id": "gate",
-          "service_id": "software.mail",
-          "filename": "gate.software.mail.json",
-          "logo_url": null,
-          "status": "added"
-        },
-        {
-          "provider_id": "gate",
-          "service_id": "software.site",
-          "filename": "gate.software.site.json",
-          "logo_url": null,
-          "status": "added"
-        }
-      ]
-    },
-    {
-      "number": 3949,
-      "title": "Add getblogfast.com/blog template",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T23:32:10Z",
-      "updated_at": "2026-12-11T23:32:49Z",
-      "merged_at": null,
-      "author": "Mohith-Kumar28",
-      "author_avatar": "https://avatars.githubusercontent.com/u/83702382?v=4",
-      "url": "https://github.com/Domain-Connect/Templates/pull/3949",
-      "labels": [
-        "hostRequired",
-        "automerge-possible"
-      ],
-      "templates": [
-        {
-          "provider_id": "getblogfast",
-          "service_id": "com.blog",
-          "filename": "getblogfast.com.blog.json",
-          "logo_url": null,
-          "status": "added"
-        }
-      ]
-    },
-    {
-      "number": 3948,
-      "title": "Add arvices.com website template",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T23:08:36Z",
-      "updated_at": "2026-12-11T23:09:18Z",
-      "merged_at": null,
-      "author": "dolap22223",
-      "author_avatar": "https://avatars.githubusercontent.com/u/63472073?v=4",
-      "url": "https://github.com/Domain-Connect/Templates/pull/3948",
-      "labels": [
-        "automerge-possible"
-      ],
-      "templates": [
-        {
-          "provider_id": "arvices",
-          "service_id": "com.website",
-          "filename": "arvices.com.website.json",
           "logo_url": null,
           "status": "added"
         }
@@ -4136,13 +3932,12 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-10T13:36:13Z",
-      "updated_at": "2026-12-10T21:55:12Z",
+      "updated_at": "2026-12-12T15:24:45Z",
       "merged_at": null,
       "author": "ryanstead1",
       "author_avatar": "https://avatars.githubusercontent.com/u/175269133?v=4",
       "url": "https://github.com/Domain-Connect/Templates/pull/3893",
       "labels": [
-        "Test links missing",
         "automerge-possible"
       ],
       "templates": [
@@ -5366,12 +5161,13 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-11-10T16:30:47Z",
-      "updated_at": "2026-11-10T16:40:22Z",
+      "updated_at": "2026-12-12T15:48:15Z",
       "merged_at": null,
       "author": "Uhirwa-melissa54",
       "author_avatar": "https://avatars.githubusercontent.com/u/182368250?v=4",
       "url": "https://github.com/Domain-Connect/Templates/pull/2983",
       "labels": [
+        "Stale",
         "Test links missing",
         "hostRequired"
       ],
@@ -5413,12 +5209,13 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-11-09T17:20:31Z",
-      "updated_at": "2026-11-09T17:21:11Z",
+      "updated_at": "2026-12-12T15:48:17Z",
       "merged_at": null,
       "author": "dattamks1",
       "author_avatar": "https://avatars.githubusercontent.com/u/327029104?v=4",
       "url": "https://github.com/Domain-Connect/Templates/pull/2955",
       "labels": [
+        "Stale",
         "PR description incomplete",
         "Checklist of common problems not complete",
         "Test links missing",
@@ -5546,12 +5343,14 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-11-05T23:26:08Z",
-      "updated_at": "2026-11-09T21:59:47Z",
+      "updated_at": "2026-12-12T15:48:24Z",
       "merged_at": null,
       "author": "tgundhus",
       "author_avatar": "https://avatars.githubusercontent.com/u/33060107?v=4",
       "url": "https://github.com/Domain-Connect/Templates/pull/2858",
-      "labels": [],
+      "labels": [
+        "Stale"
+      ],
       "templates": [
         {
           "provider_id": "waymail",
@@ -6140,7 +5939,7 @@
     "all_time": [
       {
         "login": "pawel-kow",
-        "review_count": 2731,
+        "review_count": 2752,
         "avatar_url": "https://avatars.githubusercontent.com/u/28707030?u=dcf13a53b3f5cccaca5cf0dfe5052f007e2cfc7f&v=4",
         "profile_url": "https://github.com/pawel-kow"
       },
@@ -6172,7 +5971,7 @@
     "last_30_days": [
       {
         "login": "pawel-kow",
-        "review_count": 862,
+        "review_count": 861,
         "avatar_url": "https://avatars.githubusercontent.com/u/28707030?u=dcf13a53b3f5cccaca5cf0dfe5052f007e2cfc7f&v=4",
         "profile_url": "https://github.com/pawel-kow"
       },
@@ -6550,6 +6349,24 @@
       "service_name": "AcyMailer DKIM Authentication",
       "logo_url": "https://www.acymailing.com/wp-content/uploads/2019/05/ACYMAILING_logo_mobile.png",
       "record_count": 3
+    },
+    {
+      "filename": "adalev.com.publish-apex.json",
+      "provider_id": "adalev.com",
+      "service_id": "publish-apex",
+      "provider_name": "Adalev",
+      "service_name": "Adalev published app on the root domain",
+      "logo_url": "https://adalev.com/icon.png",
+      "record_count": 4
+    },
+    {
+      "filename": "adalev.com.publish-subdomain.json",
+      "provider_id": "adalev.com",
+      "service_id": "publish-subdomain",
+      "provider_name": "Adalev",
+      "service_name": "Adalev published app on a subdomain",
+      "logo_url": "https://adalev.com/icon.png",
+      "record_count": 2
     },
     {
       "filename": "adaptlypost.com.whitelabel.json",
@@ -7755,6 +7572,15 @@
       "provider_name": "Artos",
       "service_name": "Artos storefront",
       "logo_url": "https://artosmarket.com/favicon.svg",
+      "record_count": 4
+    },
+    {
+      "filename": "arvices.com.website.json",
+      "provider_id": "arvices.com",
+      "service_id": "website",
+      "provider_name": "Arvices",
+      "service_name": "Arvices website",
+      "logo_url": "https://arvices.com/arvices.svg",
       "record_count": 4
     },
     {
@@ -13500,6 +13326,15 @@
       "record_count": 1
     },
     {
+      "filename": "elevay.app.link-host.json",
+      "provider_id": "elevay.app",
+      "service_id": "link-host",
+      "provider_name": "Elevay",
+      "service_name": "Elevay tracking link domain",
+      "logo_url": "https://elevay.app/logo-Elevay.svg",
+      "record_count": 1
+    },
+    {
       "filename": "elevayt.in.website.json",
       "provider_id": "elevayt.in",
       "service_id": "website",
@@ -15444,6 +15279,24 @@
       "record_count": 1
     },
     {
+      "filename": "gate.software.mail.json",
+      "provider_id": "gate.software",
+      "service_id": "mail",
+      "provider_name": "GATE",
+      "service_name": "GATE email sending (Pigeon)",
+      "logo_url": "https://dash.gate1.dev/public/assets/gate-wordmark-ink.svg",
+      "record_count": 6
+    },
+    {
+      "filename": "gate.software.site.json",
+      "provider_id": "gate.software",
+      "service_id": "site",
+      "provider_name": "GATE",
+      "service_name": "GATE Sites custom domain",
+      "logo_url": "https://dash.gate1.dev/public/assets/gate-wordmark-ink.svg",
+      "record_count": 3
+    },
+    {
       "filename": "gatecheck.me.protect.json",
       "provider_id": "gatecheck.me",
       "service_id": "protect",
@@ -15723,6 +15576,15 @@
       "record_count": 4
     },
     {
+      "filename": "getblogfast.com.blog.json",
+      "provider_id": "getblogfast.com",
+      "service_id": "blog",
+      "provider_name": "BlogFast",
+      "service_name": "BlogFast blog on your subdomain",
+      "logo_url": "https://getblogfast.com/favicon.svg",
+      "record_count": 2
+    },
+    {
       "filename": "getbloom.cloud.website.json",
       "provider_id": "getbloom.cloud",
       "service_id": "website",
@@ -15991,6 +15853,69 @@
       "service_name": "Pie AI Website",
       "logo_url": "https://ai.getpie.info/logo.png",
       "record_count": 1
+    },
+    {
+      "filename": "getqsoft.com.brevo-auth.json",
+      "provider_id": "getqsoft.com",
+      "service_id": "brevo-auth",
+      "provider_name": "qSoft",
+      "service_name": "qMail sending authentication (Brevo)",
+      "logo_url": "https://qmail.getqsoft.com/brand/qmail-logo.svg",
+      "record_count": 3
+    },
+    {
+      "filename": "getqsoft.com.qmail-discovery.json",
+      "provider_id": "getqsoft.com",
+      "service_id": "qmail-discovery",
+      "provider_name": "qSoft",
+      "service_name": "qMail email client discovery",
+      "logo_url": "https://qmail.getqsoft.com/brand/qmail-logo.svg",
+      "record_count": 2
+    },
+    {
+      "filename": "getqsoft.com.qmail-dmarc.json",
+      "provider_id": "getqsoft.com",
+      "service_id": "qmail-dmarc",
+      "provider_name": "qSoft",
+      "service_name": "qMail DMARC monitoring",
+      "logo_url": "https://qmail.getqsoft.com/brand/qmail-logo.svg",
+      "record_count": 1
+    },
+    {
+      "filename": "getqsoft.com.qmail-inbound.json",
+      "provider_id": "getqsoft.com",
+      "service_id": "qmail-inbound",
+      "provider_name": "qSoft",
+      "service_name": "qMail inbound email",
+      "logo_url": "https://qmail.getqsoft.com/brand/qmail-logo.svg",
+      "record_count": 2
+    },
+    {
+      "filename": "getqsoft.com.qmail-verification.json",
+      "provider_id": "getqsoft.com",
+      "service_id": "qmail-verification",
+      "provider_name": "qSoft",
+      "service_name": "qMail domain verification",
+      "logo_url": "https://qmail.getqsoft.com/brand/qmail-logo.svg",
+      "record_count": 1
+    },
+    {
+      "filename": "getqsoft.com.ses-dkim.json",
+      "provider_id": "getqsoft.com",
+      "service_id": "ses-dkim",
+      "provider_name": "qSoft",
+      "service_name": "qMail sending authentication (Amazon SES DKIM)",
+      "logo_url": "https://qmail.getqsoft.com/brand/qmail-logo.svg",
+      "record_count": 3
+    },
+    {
+      "filename": "getqsoft.com.ses-mailfrom.json",
+      "provider_id": "getqsoft.com",
+      "service_id": "ses-mailfrom",
+      "provider_name": "qSoft",
+      "service_name": "qMail bounce domain (Amazon SES custom MAIL FROM)",
+      "logo_url": "https://qmail.getqsoft.com/brand/qmail-logo.svg",
+      "record_count": 2
     },
     {
       "filename": "getreadydigital.com.cname-record.json",
@@ -17853,7 +17778,7 @@
       "provider_name": "Hajor",
       "service_name": "Hajor website and work mail sending",
       "logo_url": "https://hajor.sa/icons/hajor-512.png",
-      "record_count": 5
+      "record_count": 6
     },
     {
       "filename": "hala.qa.customdomain.json",
@@ -18603,6 +18528,24 @@
       "record_count": 1
     },
     {
+      "filename": "hookrabbit.com.email.json",
+      "provider_id": "hookrabbit.com",
+      "service_id": "email",
+      "provider_name": "HookRabbit",
+      "service_name": "HookRabbit guide email",
+      "logo_url": "https://www.hookrabbit.com/brand/logo.png",
+      "record_count": 1
+    },
+    {
+      "filename": "hookrabbit.com.landingpage.json",
+      "provider_id": "hookrabbit.com",
+      "service_id": "landingpage",
+      "provider_name": "HookRabbit",
+      "service_name": "HookRabbit landing page",
+      "logo_url": "https://www.hookrabbit.com/brand/logo.png",
+      "record_count": 1
+    },
+    {
       "filename": "hooveacademy.com.portal-cname.json",
       "provider_id": "hooveacademy.com",
       "service_id": "portal-cname",
@@ -18977,6 +18920,15 @@
       "service_id": "email",
       "provider_name": "Hyperzod",
       "service_name": "Hyperzod Email",
+      "logo_url": "https://www.hyperzod.com/images/hyperzod_logo.png",
+      "record_count": 2
+    },
+    {
+      "filename": "hyperzod.com.store-root.json",
+      "provider_id": "hyperzod.com",
+      "service_id": "store-root",
+      "provider_name": "Hyperzod",
+      "service_name": "Hyperzod store on your root domain",
       "logo_url": "https://www.hyperzod.com/images/hyperzod_logo.png",
       "record_count": 2
     },
@@ -20039,7 +19991,7 @@
       "service_id": "mail-dmarc",
       "provider_name": "K8 HQ",
       "service_name": "K8 HQ: DMARC record, reports to K8 HQ (does not move your mail). Approve only if you are setting up K8 HQ yourself right now.",
-      "logo_url": "https://k8hq.com/favicon.png",
+      "logo_url": "https://k8hq.com/logo.svg",
       "record_count": 1
     },
     {
@@ -20048,7 +20000,7 @@
       "service_id": "mail-from",
       "provider_name": "K8 HQ",
       "service_name": "K8 HQ: bounce address for your domain (does not move your mail). Approve only if you are setting up K8 HQ yourself right now.",
-      "logo_url": "https://k8hq.com/favicon.png",
+      "logo_url": "https://k8hq.com/logo.svg",
       "record_count": 2
     },
     {
@@ -20057,7 +20009,7 @@
       "service_id": "mail-mx",
       "provider_name": "K8 HQ",
       "service_name": "K8 HQ: move incoming mail to K8 HQ. Approve only if you are setting up K8 HQ yourself right now.",
-      "logo_url": "https://k8hq.com/favicon.png",
+      "logo_url": "https://k8hq.com/logo.svg",
       "record_count": 1
     },
     {
@@ -20066,7 +20018,7 @@
       "service_id": "mail-setup",
       "provider_name": "K8 HQ",
       "service_name": "K8 HQ: sending records (does not move your mail). Approve only if you are setting up K8 HQ yourself right now.",
-      "logo_url": "https://k8hq.com/favicon.png",
+      "logo_url": "https://k8hq.com/logo.svg",
       "record_count": 4
     },
     {
@@ -20075,7 +20027,7 @@
       "service_id": "mail-verify",
       "provider_name": "K8 HQ",
       "service_name": "K8 HQ: prove you own this domain. Approve only if you are setting up K8 HQ yourself right now.",
-      "logo_url": "https://k8hq.com/favicon.png",
+      "logo_url": "https://k8hq.com/logo.svg",
       "record_count": 1
     },
     {
@@ -23256,6 +23208,15 @@
       "record_count": 3
     },
     {
+      "filename": "maxxie.app.email.json",
+      "provider_id": "maxxie.app",
+      "service_id": "email",
+      "provider_name": "Maxxie",
+      "service_name": "Maxxie email sending",
+      "logo_url": "https://www.maxxie.app/maxxie-logo.svg",
+      "record_count": 5
+    },
+    {
       "filename": "mazati.co.il.site.json",
       "provider_id": "mazati.co.il",
       "service_id": "site",
@@ -23362,6 +23323,24 @@
       "service_name": "Email hosting",
       "logo_url": "https://megheemail.online/logo.svg",
       "record_count": 8
+    },
+    {
+      "filename": "meingastreich.com.custom-domain.json",
+      "provider_id": "meingastreich.com",
+      "service_id": "custom-domain",
+      "provider_name": "Mein Gastreich",
+      "service_name": "Website",
+      "logo_url": "https://app.meingastreich.com/static/brand/mg-mark.svg",
+      "record_count": 3
+    },
+    {
+      "filename": "meingastreich.com.mail-dmarc.json",
+      "provider_id": "meingastreich.com",
+      "service_id": "mail-dmarc",
+      "provider_name": "Mein Gastreich",
+      "service_name": "E-Mail-Schutz (DMARC)",
+      "logo_url": "https://app.meingastreich.com/static/brand/mg-mark.svg",
+      "record_count": 1
     },
     {
       "filename": "mel.iq.store-apex.json",
@@ -27070,6 +27049,15 @@
       "service_name": "Peleka Domain Authentication",
       "logo_url": "https://files.peleka.io/assets/images/logo.svg",
       "record_count": 3
+    },
+    {
+      "filename": "pelican.dev.flock-custom-domain.json",
+      "provider_id": "pelican.dev",
+      "service_id": "flock-custom-domain",
+      "provider_name": "Pelican",
+      "service_name": "Flock custom domain",
+      "logo_url": "https://pelican.dev/img/site/logo.png",
+      "record_count": 1
     },
     {
       "filename": "peloran.com.email.json",
@@ -31599,6 +31587,15 @@
       "record_count": 13
     },
     {
+      "filename": "seqra.app.dmarc-reports.json",
+      "provider_id": "seqra.app",
+      "service_id": "dmarc-reports",
+      "provider_name": "Seqra",
+      "service_name": "DMARC record with reports",
+      "logo_url": "https://seqra.app/favicon.svg",
+      "record_count": 1
+    },
+    {
       "filename": "seqra.app.dmarc.json",
       "provider_id": "seqra.app",
       "service_id": "dmarc",
@@ -31786,6 +31783,15 @@
       "service_name": "Shapilo e-shop",
       "logo_url": "https://shapilo.com/assets/shapilo/logo-shapilo.svg",
       "record_count": 3
+    },
+    {
+      "filename": "sharemango.com.custom-domain.json",
+      "provider_id": "sharemango.com",
+      "service_id": "custom-domain",
+      "provider_name": "ShareMango",
+      "service_name": "Custom domain for share links",
+      "logo_url": "https://sharemango.com/icon.svg",
+      "record_count": 1
     },
     {
       "filename": "sharpsent.com.dmarc.json",
@@ -34209,6 +34215,15 @@
       "record_count": 6
     },
     {
+      "filename": "t-host.co.uk.verify.json",
+      "provider_id": "t-host.co.uk",
+      "service_id": "verify",
+      "provider_name": "THOST",
+      "service_name": "THOST domain confirmation",
+      "logo_url": "https://www.t-host.co.uk/og-image.png",
+      "record_count": 1
+    },
+    {
       "filename": "t3store.com.br.loja.json",
       "provider_id": "t3store.com.br",
       "service_id": "loja",
@@ -35352,6 +35367,24 @@
       "record_count": 1
     },
     {
+      "filename": "tourtify.com.subdomain.json",
+      "provider_id": "tourtify.com",
+      "service_id": "subdomain",
+      "provider_name": "Tourtify",
+      "service_name": "Website address on a subdomain",
+      "logo_url": "https://app.tourtify.com/logo.svg",
+      "record_count": 2
+    },
+    {
+      "filename": "tourtify.com.website.json",
+      "provider_id": "tourtify.com",
+      "service_id": "website",
+      "provider_name": "Tourtify",
+      "service_name": "Website address",
+      "logo_url": "https://app.tourtify.com/logo.svg",
+      "record_count": 3
+    },
+    {
       "filename": "towerview.site.website.json",
       "provider_id": "towerview.site",
       "service_id": "website",
@@ -35494,6 +35527,15 @@
       "service_name": "Tribefii Site Setup",
       "logo_url": "https://app.tribefii.com/Images/tribefii250x250.png",
       "record_count": 2
+    },
+    {
+      "filename": "tridentradar.com.domain-verify.json",
+      "provider_id": "tridentradar.com",
+      "service_id": "domain-verify",
+      "provider_name": "Trident Radar",
+      "service_name": "Domain ownership verification",
+      "logo_url": null,
+      "record_count": 1
     },
     {
       "filename": "trinity369.io.website.json",
@@ -38895,7 +38937,7 @@
       "provider_name": "Zinq Mail",
       "service_name": "Zinq Mail email hosting",
       "logo_url": "https://zinqmail.com/icon-512.png",
-      "record_count": 10
+      "record_count": 14
     },
     {
       "filename": "zivyaa.co.in.mail.json",
